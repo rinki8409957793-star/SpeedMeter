@@ -10,7 +10,7 @@
         android:allowBackup="true"
         android:label="SpeedMeter"
         android:supportsRtl="true"
-        android:theme="@style/Theme.Material3.Dark.NoActionBar">
+        android:theme="@style/Theme.AppCompat.Dark.NoActionBar">
 
         <activity
             android:name=".MainActivity"
