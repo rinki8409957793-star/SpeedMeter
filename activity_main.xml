@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#0b0e14"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="SpeedMeter"
+        android:textColor="#e6ecf5"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp" />
+
+    <TextView
+        android:id="@+id/statusText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Live Status-Bar Internet Speed Monitor"
+        android:textColor="#8b9bb4"
+        android:textSize="14sp"
+        android:layout_marginBottom="36dp" />
+
+    <Button
+        android:id="@+id/btnStart"
+        android:layout_width="220dp"
+        android:layout_height="54dp"
+        android:text="Start Speed Meter"
+        android:backgroundTint="#3b82f6"
+        android:textColor="#ffffff"
+        android:layout_marginBottom="14dp" />
+
+    <Button
+        android:id="@+id/btnStop"
+        android:layout_width="220dp"
+        android:layout_height="54dp"
+        android:text="Stop Speed Meter"
+        android:backgroundTint="#ef4444"
+        android:textColor="#ffffff" />
+
+</LinearLayout>
